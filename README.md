@@ -16,7 +16,7 @@
 
 <p align="center">
   The <a href="https://github.com/stablyai/orca">Orca</a> port of the
-  <a href="https://github.com/ducdev2k1/workspace-script-runner">Workspace Script Runner</a> VS Code extension.
+  <a href="https://github.com/duknd/workspace-script-runner">Workspace Script Runner</a> VS Code extension.
 </p>
 
 ---
